@@ -1,0 +1,23 @@
+^show: true
+^type: 1
+^title: GreaterAmongUs v1.5.1
+^subtitle: Among Us 2026.12.1 update
+^listtitle: GAU v1.5.1
+^date: 2026-12-12T12:00:00.0000000Z
+
+^content-en_US:
+ # GreaterAmongUs v1.5.1
+
+ Updated for the **Among Us 2026.12.1** (December) update.
+ ---
+
+ ## Change Log
+
+ - Built and checked against Among Us **2026.12.1**. No warning about an unsupported game version any more.
+ - Nothing the mod uses changed in this game update: the anti-cheat, Judge and Influencer checks and every other
+   feature work as in v1.5.0.
+ - 2026.9.29 is still supported.
+ ---
+ ## [Github](https://github.com/BillyLoomis-dev/GreaterAmongUs)
+
+ Based on BetterAmongUs by D1GQ - GPL v3.0

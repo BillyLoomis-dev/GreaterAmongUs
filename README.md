@@ -1,6 +1,6 @@
 # GreaterAmongUs
 
-A client-sided anti-cheat and quality-of-life mod for **Among Us** (64-bit, **2026.9.29**), made for the
+A client-sided anti-cheat and quality-of-life mod for **Among Us** (64-bit, **2026.12.1**, also 2026.9.29), made for the
 **Steam** version.
 
 GreaterAmongUs is a **fork of [BetterAmongUs](https://github.com/D1GQ/BetterAmongUs) by D1GQ**, now based on
@@ -94,7 +94,7 @@ Everything BetterAmongUs 1.3.4 has, plus:
    [latest release](https://github.com/BillyLoomis-dev/GreaterAmongUs/releases/latest).
 3. Put it in `Among Us\BepInEx\plugins\`. Remove `BetterAmongUs.dll` and any older GreaterAmongUs DLL
    from that folder so only one is loaded.
-4. Start Among Us. The main menu shows `♻GAU♻ v1.5.0`.
+4. Start Among Us. The main menu shows `♻GAU♻ v1.5.1`.
 
 ### Option 2 - BetterAmongUs zip, then swap the DLL (no BepInEx yet)
 
@@ -122,7 +122,7 @@ The easiest way if you have no mods yet: one zip with BepInEx and GreaterAmongUs
      level, or BepInEx won't start.
    - Coming from BetterAmongUs? Delete `BetterAmongUs.dll` from `BepInEx\plugins\` so only one is loaded.
 5. Start Among Us. The first start takes about a minute while BepInEx sets itself up; the main menu then shows
-   `♻GAU♻ v1.5.0`.
+   `♻GAU♻ v1.5.1`.
 
 To uninstall, delete `BepInEx`, `dotnet`, `winhttp.dll` and `doorstop_config.ini` from the game folder
 (and `.doorstop_version` / `changelog.txt` if they are there).
@@ -138,8 +138,9 @@ dotnet build -c Release
 
 The DLL is `src\bin\Release\net6.0\GreaterAmongUs.dll`.
 
-By default the game libraries come from the `AmongUs.GameLibs.Steam` 2026.9.29 NuGet package. If a game update
-is out before that package, build against your own game instead (start Among Us once with BepInEx first):
+By default the game libraries come from the `AmongUs.GameLibs.Steam` 2026.9.29 NuGet package. None of the game
+code GreaterAmongUs uses changed in 2026.12.1, so that package still builds a DLL that works on 2026.12.1. To build
+against your own (newer) game instead, start Among Us once with BepInEx first, then:
 
 ```bash
 dotnet build -c Release -p:InteropDir="C:\Program Files (x86)\Steam\steamapps\common\Among Us\BepInEx\interop"
